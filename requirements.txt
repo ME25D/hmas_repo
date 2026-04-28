@@ -1,0 +1,12 @@
+# HMAS Faz 1 — Minimum Bağımlılıklar
+# pip install -r requirements.txt
+
+# Async HTTP (API çağrıları)
+aiohttp>=3.9.0
+
+# Environment variable yönetimi
+python-dotenv>=1.0.0
+
+# Test
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

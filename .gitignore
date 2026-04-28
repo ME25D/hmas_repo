@@ -1,0 +1,32 @@
+# Secrets — ASLA commit etme
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs (yapı korunsun, içerik gitmesin)
+logs/*.json
+logs/*.log
+!logs/.gitkeep
+
+# Test çıktıları
+.pytest_cache/
+.coverage
+htmlcov/
